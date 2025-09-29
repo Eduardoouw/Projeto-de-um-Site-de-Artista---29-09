@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Artístico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cabeçalho com Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Music<span>Studio</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Originalidade & Continuar no top 1</h1>
+            <p>Transforme o ritmo da sua vida com a batida certa.</p>
+            <a href="#projects" class="btn">Ver Mais</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Mim</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="img/jd-samir.jpg" alt="Foto do Artista">
+                </div>
+                <div class="about-text">
+                    <h3>Olá, eu sou o JD Samir</h3>
+                    <p>DJ Samir é um produtor musical brasileiro, baseado em São Paulo. Ele começou sua trajetória em 2021, focando em remixes e produções no gênero funk brasileiro. Sua abordagem inicial envolveu criar versões funk de músicas populares, o que rapidamente chamou atenção nas plataformas digitais e nas redes sociais.</p>
+                    <p>O artista ganhou destaque por sua habilidade em misturar batidas eletrônicas com o ritmo característico do funk brasileiro. Seu estilo incorpora elementos de "phonk" brasileiro, uma variação que combina graves pesados e ritmos contagiantes. Em 2023, sua faixa "Louca Encubada" viralizou, consolidando sua relevância no cenário musical nacional e internacional.</p>
+                    <p>Entre suas produções mais conhecidas estão "Montagem Xonada" (nas versões original e slowed), que se tornaram populares em plataformas como Spotify e Apple Music. Suas tracks frequentemente aparecem em playlists de funk e música eletrônica, atraindo tanto fãs do gênero quanto novos ouvintes pelo apelo dançante e inovador.</p>
+                    <p>DJ Samir conquistou um público global, especialmente após o sucesso de suas faixas nas redes sociais e plataformas de streaming. Ele mantém uma presença ativa no Spotify, Deezer e outras plataformas, onde suas músicas acumulam milhares de streams. Além disso, sua influência no "phonk" brasileiro ajudou a levar o gênero a novos públicos ao redor do mundo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meus Projetos</h2>
+            </div>
+            <div class="gallery">
+                <!-- Projeto 1 -->
+                <div class="gallery-item">
+                    <img src="img/album.jpg" alt="Design de Interface" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Albuns de Músicas</h3>
+                        <p>Album do artista com todas as produções.</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="gallery-item">
+                    <img src="img/colaborador 2.jpg" alt="Identidade Visual" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Colaboradores</h3>
+                        <p>Colaboradores de audio vizual de suas produções mais recentes!</p>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3 -->
+                <div class="gallery-item">
+                    <img src="img/impacto musical.jpg" alt="Ilustração Digital" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>impacto Sociais</h3>
+                        <p>Uma série de informações para listas impactos sociais na musica Brasileira, influênciada por JD-samir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p><i class="fas fa-envelope"></i> ola@artstudio.com</p>
+                    <p><i class="fas fa-phone"></i> +55 (11) 99999-9999</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</p>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nome</label>
+                            <input type="text" id="name" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="Seu melhor e-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" placeholder="Como posso ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2023 ArtStudio - Todos os direitos reservados</p>
+                <a href="#home" class="back-to-top">
+                    <i class="fas fa-arrow-up"></i> Voltar ao topo
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
